@@ -1,0 +1,54 @@
+@import "../base/base";
+
+.navbar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px 0 0; // Sol tarafı 0 yaptık çünkü logo kutusu en solda
+  height: 80px;
+  z-index: 100;
+
+  .navbar-logo {
+    background-color: var(--color-green); // Senin base'deki koyu yeşilin
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 40px;
+    color: #fff;
+    
+    .logo-text { font-weight: bold; font-size: 1.2rem; }
+    .logo-subtext { font-size: 0.7rem; opacity: 0.8; }
+  }
+
+  .navbar-menu {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+
+    margin-right: auto;
+    margin-left: 140px;
+    
+
+    li a {
+      text-decoration: none;
+      color: var(--text-color);
+      font-weight: 500;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 1rem;
+      
+      
+      &.active {
+        border-bottom: 2px solid var(--color-green);
+        padding-bottom: 5px;
+      }
+    }
+
+  }
+
+
+}

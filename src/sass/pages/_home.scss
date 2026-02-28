@@ -1,0 +1,87 @@
+@import "../base/base";
+
+.home-page {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  height: 100vh;
+  padding: 0 50px;
+  position: relative;
+
+  background: linear-gradient(
+    to right, 
+    var(--bg-primary) 0%, 
+    var(--bg-primary) 75%, // Sol tarafın bittiği yer
+    var(--bg-secondary) 75%,   // Sağ tarafın başladığı yer (keskin geçiş)
+    var(--bg-secondary) 100%
+  );
+    // Metinlerin olduğu orta kısım
+    .content-box {
+        max-width: 500px;
+
+        .subtitle {
+            color: var(--color-green);
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .title {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .description {
+            margin-bottom: 30px;
+            line-height: 1.6;
+            color: var(--color-green);
+        }
+
+        .products-btn {
+            background-color: var(--products-btn); // Base'deki sarı
+            border: none;
+            padding: 15px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: var(--button-shadow-green);
+        }
+    }
+
+    // Sağdaki dairesel alan
+    .image-container {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 20px;
+
+        .circle {
+            width: 450px;
+            height: 450px;
+            background-color: var(--bg-circle);
+            border-radius: 50%;
+            box-shadow: var(--box-shadow-green);
+        }
+
+        .main-image {
+            position: absolute;
+            width: 100%; // Daireden taşması için
+            z-index: 5;
+        }
+    }
+
+    // Alt bilgi
+    .footer-info {
+        position: absolute;
+        bottom: 30px;
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        color: var(--color-green);
+        font-size: 0.8rem;
+    }
+
+
+
+}

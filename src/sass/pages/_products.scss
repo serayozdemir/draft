@@ -1,0 +1,60 @@
+@import "../base/base";
+
+.products-page{
+
+    margin-top: 150px;
+    margin-left: 70px;
+    margin-right: 70px;
+
+    .card-group{
+
+        padding:20px;
+        border: 1px solid black;
+        border-radius: 20px;
+  
+        display: grid;
+        gap: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        
+
+        @media (max-width: 1200px) {
+            grid-template-columns: 1fr;
+        }
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            padding: 20px;
+        }
+
+
+        .card{
+            margin: 10px;
+            padding:10px;
+            border: 1px solid black;
+            border-radius: 16px;
+
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+
+            .card-photo{
+
+                
+                img {
+                    width: 150%;
+                    height: auto;
+                    object-fit: contain; // Resmin oranını bozmadan sığdırır
+                }
+            }
+
+            .card-info{
+                margin-left: 50px;
+            }
+
+            
+
+        }
+        
+
+    }
+}
