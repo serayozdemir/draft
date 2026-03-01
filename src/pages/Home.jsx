@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
 import Navbar from '../components/Navbar';
-import aluminyum from "../images/aluminyum.png";
+import candy from "../images/candy.png";
 
 export default function Home() {
   return (
@@ -11,7 +11,7 @@ export default function Home() {
       {/* Ana Metin Bloğu */}
       <div className="content-box">
         <h4 className="subtitle">WELCOME TO THE SITE!</h4>
-        <h1 className="title">Get Some  <br /> Aluminyum</h1>
+        <h1 className="title">Get Some  <br /> Candy.</h1>
         <p className="description">
           Well-priced and easy to work with - check out <br />
           our selection of pipes, bongs and bubblers.
@@ -25,7 +25,7 @@ export default function Home() {
       <div className="image-container">
         <div className="circle"></div>
         {/* Resim dosyanı images klasörüne eklemeyi unutma */}
-        <img src={aluminyum} alt="product" className="main-image" />
+        <img src={candy} alt="product" className="main-image" />
       </div>
 
       {/* Footer */}
