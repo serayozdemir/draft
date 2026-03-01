@@ -8,13 +8,7 @@
   padding: 0 50px;
   position: relative;
 
-  background: linear-gradient(
-    to right, 
-    var(--bg-primary) 0%, 
-    var(--bg-primary) 75%, // Sol tarafın bittiği yer
-    var(--bg-secondary) 75%,   // Sağ tarafın başladığı yer (keskin geçiş)
-    var(--bg-secondary) 100%
-  );
+
     // Metinlerin olduğu orta kısım
     .content-box {
         max-width: 500px;

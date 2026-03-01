@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Zalando+Sans:ital,wght@0,300;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Zalando+Sans:ital,wght@0,300;1,300&display=swap');
 :root {
     --bg-primary: #e6e6e9;
     --bg-secondary: #adb5bd;
@@ -7,12 +7,22 @@
     --color-green: #475b63;
     --products-btn: #bfd8bd;
 
+    --price-red:#d90429;
+
     --box-shadow-green : 0px 0px 20px 15px rgba(107,144,128,0.7);
     --button-shadow-green: 0px 0px 20px 10px rgba(107,144,128,0.5);
+    --box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 
-
-    --font-family: "Libre Baskerville", serif;
+    --font-family: "Zalando Sans", sans-serif;
     --text-color: #1a0a10;
+
+    --background: linear-gradient(
+    to right, 
+    var(--bg-primary) 0%, 
+    var(--bg-primary) 75%, 
+    var(--bg-secondary) 75%,   
+    var(--bg-secondary) 100%
+  );
 }
 
 
@@ -27,8 +37,9 @@ html {
 }
 
 .main-container{
-    background-color: var(--bg-primary);
+    background: var(--background);
     font-family: var(--font-family);
+    font-size: large;
     color: var(--text-color);
     overflow-x: hidden;
     min-height: 100vh;

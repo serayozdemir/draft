@@ -1,0 +1,80 @@
+@import "../base/base";
+
+.card-container{
+
+    //background-color: var(--bg-primary);
+    background-color: var(--bg-secondary);
+    //box-shadow: var(--box-shadow-green); //değişecek
+
+    padding:20px;
+    //border: 0px solid var(--color-green);
+    border-radius: 20px;
+  
+    display: grid;
+    gap: 20px;
+    
+
+    @media (max-width: 1200px) {
+        grid-template-columns: 1fr;
+    }
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+        padding: 20px;
+    }
+
+    .card{
+        margin: 10px;
+        padding:10px;
+        //border:
+        box-shadow: var(--box-shadow); //değişecek daha yumuşak olmalı 
+        border-radius: 16px;
+        background-color: var(--bg-primary);
+        
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        .card-photo{
+
+            margin-left: 10px;
+            display: flex;
+            width: 200px;
+            height: 300px;
+
+            
+            img {
+                margin-top: 10px;
+                margin-bottom: 20px;
+                object-fit: contain;
+                border-radius: 12px; 
+            }
+        }
+
+        .card-info{
+
+            padding: 10px;
+            margin-left: 100px;
+            margin-right: 20px;
+            margin-top: 7px;
+
+            h3{
+                justify-self: center;
+                color: var(--color-green);
+            }
+
+            p{
+                padding-top:10px;
+                padding-left: 10px;
+            }
+
+            .price{
+                color:var(--price-red);
+            }
+        }
+
+                
+
+    }
+}
