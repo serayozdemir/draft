@@ -1,8 +1,10 @@
 @import "./base/base";
 
 @import "./components/navbar";
-@import "./components/_card";
+@import "./components/card";
+@import "./components/sideBar";
 
 
 @import "./pages/home";
 @import "./pages/products";
+@import "./pages/adminPanel";

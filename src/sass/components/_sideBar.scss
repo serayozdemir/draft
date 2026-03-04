@@ -1,0 +1,117 @@
+@import "../base/base";
+
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: var(--bg-sideBar);
+  transition: width 0.3s ease;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+
+  // KAPALI DURUMU
+  &.closed {
+    width: 80px;
+    overflow: visible !important; // Tooltip'in görünmesi için hayatidir
+
+    .sidebar-text {
+      display: none; // Yazıları tamamen yok et
+    }
+
+    .sidebar-logo {
+      display: flex;
+      justify-content: center;
+    }
+
+    .sidebar-link {
+      justify-content: center;
+      padding: 15px 0;
+
+      .sidebar-icon {
+        margin-right: 0; // İkonun sağındaki boşluğu kaldır
+      }
+
+      // SADECE KAPALIYKEN HOVER'DA TOOLTIP GÖSTER
+      &:hover::after {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(-50%) translateX(20px);
+      }
+    }
+  }
+
+  .sidebar-header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .sidebar-logo {
+      font-family: var(--font-family);
+      color: var(--color-green);
+    }
+
+    .sidebar-toggle {
+      width: 30px;
+      height: 30px;
+      background-color: #78c6a3;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      color: white;
+    }
+  }
+
+  .sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 8px;
+
+    .sidebar-link {
+      position: relative; // Tooltip için merkez noktası
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      text-decoration: none;
+      color: var(--text-color);
+      border-radius: 8px;
+      transition: all 0.2s;
+
+      &:hover {
+        background: rgba(0, 0, 0, 0.05);
+      }
+
+      .sidebar-icon {
+        margin-right: 15px;
+        font-size: 1.2rem;
+      }
+
+      // TOOLTIP TASARIMI
+      &::after {
+        content: attr(data-tooltip);
+        position: absolute;
+        left: 100%; // Linkin tam bittiği yer
+        top: 50%;
+        transform: translateY(-50%) translateX(10px);
+        background-color: #333; // Görünmesi için şimdilik koyu bir renk verelim
+        color: white;
+        padding: 6px 12px;
+        border-radius: 4px;
+        font-size: 0.8rem;
+        white-space: nowrap;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transition: all 0.2s ease;
+        z-index: 9999;
+        box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+      }
+    }
+  }
+}

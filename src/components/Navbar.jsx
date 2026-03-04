@@ -5,8 +5,8 @@ export default function Navbar() {
     <div className='navbar-container'>
         <nav className="navbar">
             <div className="navbar-logo">
-                <span className="logo-text">aluminyum.</span>
-                <span className="logo-subtext">getaluminyum.com</span>
+                <span className="logo-text">Candy.</span>
+                <span className="logo-subtext">getacandy.com</span>
             </div>
 
             {/* Orta Menü Linkleri */}

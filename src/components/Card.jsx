@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react'
-import aluminyum from "../images/aluminyum.png";
 
 
 export default function Card() {
