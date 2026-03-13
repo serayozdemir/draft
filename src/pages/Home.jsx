@@ -17,7 +17,7 @@ export default function Home() {
           our selection of pipes, bongs and bubblers.
         </p>
         <Link to="/products">
-          <button className="products-btn">SHOP PRODUCTS &rarr;</button>
+          <button className="products-btn">PRODUCTS &rarr;</button>
         </Link>
       </div>
 

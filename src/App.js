@@ -1,6 +1,7 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
+import About from './pages/About';
 import Products from './pages/Products';
 import AdminPanel from './pages/AdminPanel';
 import "./sass/index.scss";
@@ -10,6 +11,7 @@ export default function App() {
     <div className='main-container'>
       <Routes>
         <Route path='/' element={<Home/>}/>
+        <Route path='/about' element={<About/>}/>
         <Route path='/products' element={<Products/>}/>
         <Route path='/adminPanel' element={<AdminPanel/>}/>
       </Routes>

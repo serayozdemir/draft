@@ -11,7 +11,7 @@ export default function Navbar() {
 
             {/* Orta Menü Linkleri */}
             <ul className="navbar-menu">
-                <li><a href="/" className="active">Shop</a></li>
+                <li><a href="/" className="active">Products</a></li>
                 <li><a href="/about">About</a></li>
                 <li><a href="/contact">Contact</a></li>
             </ul>
