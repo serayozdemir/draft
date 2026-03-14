@@ -17,7 +17,7 @@
     --font-family: "Zalando Sans", sans-serif;
     --text-color: #1a0a10;
 
-    --background: linear-gradient(
+    --background-home: linear-gradient(
     to right, 
     var(--bg-primary) 0%, 
     var(--bg-primary) 75%, 
@@ -38,7 +38,7 @@ html {
 }
 
 .main-container{
-    background: var(--background);
+    background: var(--bg-primary);
     font-family: var(--font-family);
     font-size: large;
     color: var(--text-color);

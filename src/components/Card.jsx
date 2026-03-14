@@ -3,6 +3,8 @@ import { useState, useEffect } from 'react'
 
 export default function Card() {
     const [products, setProducts] = useState([]);
+    const [showMore, setShowMore] = useState(false);
+
     
     useEffect(() => {
         fetch('https://dummyjson.com/products')
@@ -14,8 +16,6 @@ export default function Card() {
         .catch(err => console.error('Hata:', err));
 
     }, []);
-
-
 
 
   return (
@@ -30,10 +30,24 @@ export default function Card() {
                 </div>
                 <div className="card-info">
                     <h3>{product.title}</h3>
-                    <p> description : {product.description}</p> 
-                    <p> category : {product.category}</p>  
-                    <p className='price'> price : {product.price}</p>   
-                    <p> stock : {product.stock}</p> 
+                    <p className='description'> description : {product.description}</p> 
+                    
+
+                    {showMore && (
+                        <div className='extra-details'>
+                            <p> category : {product.category}</p>  
+                            <p className='price'> price : {product.price}</p>   
+                            <p> stock : {product.stock}</p>
+                        </div>
+                    )}
+                    
+                    <button 
+                        className="button-34" 
+                        onClick={() => setShowMore(!showMore)}
+                    >
+                        {showMore ? 'Show Less' : 'More'}
+                    </button>
+                     
                 </div>
                              
             </div>

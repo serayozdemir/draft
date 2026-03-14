@@ -6,9 +6,9 @@ export default function Sidebar() {
   const location = useLocation();
 
   const menuItems = [
-    { title: 'Dashboard', path: '/', icon: '📊' },
-    { title: 'Products', path: '/products', icon: '📦' },
-    { title: 'About Us', path: '/about', icon: 'ℹ️' },
+    { title: 'Dashboard', path: '/', icon: '' },
+    { title: 'Products', path: '/products', icon: '' },
+    { title: 'About Us', path: '/about', icon: '' },
   ];
 
   return (

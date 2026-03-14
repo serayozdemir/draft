@@ -1,19 +1,38 @@
-import React from 'react'
+import React from 'react';
+import { NavLink, Link } from 'react-router-dom';
 
 export default function Navbar() {
   return (
     <div className='navbar-container'>
         <nav className="navbar">
-            <div className="navbar-logo">
+            <Link to="/" className="navbar-logo">
                 <span className="logo-text">Candy.</span>
                 <span className="logo-subtext">getacandy.com</span>
-            </div>
+            </Link>
 
             {/* Orta Menü Linkleri */}
             <ul className="navbar-menu">
-                <li><a href="/" className="active">Products</a></li>
-                <li><a href="/about">About</a></li>
-                <li><a href="/contact">Contact</a></li>
+                <li>
+                    <NavLink to="/" className={({ isActive }) => isActive ? "active" : ""}>
+                    Home
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/products" className={({ isActive }) => isActive ? "active" : ""}>
+                    Products
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/about" className={({ isActive }) => isActive ? "active" : ""}>
+                    About
+                    </NavLink>
+                </li>
+                <li>
+                    <NavLink to="/contact" className={({ isActive }) => isActive ? "active" : ""}>
+                    Contact
+                    </NavLink>
+                </li>
+                
             </ul>
         </nav>
     </div>
