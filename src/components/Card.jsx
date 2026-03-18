@@ -3,7 +3,7 @@ import { useState, useEffect } from 'react'
 
 export default function Card() {
     const [products, setProducts] = useState([]);
-    const [showMore, setShowMore] = useState(false);
+    const [expandedId, setExpandedId] = useState(null);
 
     
     useEffect(() => {
@@ -16,6 +16,15 @@ export default function Card() {
         .catch(err => console.error('Hata:', err));
 
     }, []);
+
+
+    const handleToggle = (id) => {
+        if (expandedId === id) {
+            setExpandedId(null); 
+        } else {
+            setExpandedId(id);
+        }
+    };
 
 
   return (
@@ -33,19 +42,20 @@ export default function Card() {
                     <p className='description'> description : {product.description}</p> 
                     
 
-                    {showMore && (
-                        <div className='extra-details'>
-                            <p> category : {product.category}</p>  
-                            <p className='price'> price : {product.price}</p>   
-                            <p> stock : {product.stock}</p>
-                        </div>
-                    )}
+                    {expandedId === product.id && (
+                            <div className='extra-details'>
+                                <p> category : {product.category}</p>  
+                                <p className='price'> price : {product.price}</p>   
+                                <p> stock : {product.stock}</p>
+                            </div>
+                        )
+                    }
                     
                     <button 
                         className="button-34" 
-                        onClick={() => setShowMore(!showMore)}
+                        onClick={() => handleToggle(product.id)}
                     >
-                        {showMore ? 'Show Less' : 'More'}
+                        {expandedId === product.id ? 'Show Less' : 'More'}
                     </button>
                      
                 </div>
