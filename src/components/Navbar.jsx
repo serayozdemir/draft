@@ -28,8 +28,8 @@ export default function Navbar() {
                     </NavLink>
                 </li>
                 <li>
-                    <NavLink to="/contact" className={({ isActive }) => isActive ? "active" : ""}>
-                    Contact
+                    <NavLink to="/contacts" className={({ isActive }) => isActive ? "active" : ""}>
+                    Contacts
                     </NavLink>
                 </li>
                 

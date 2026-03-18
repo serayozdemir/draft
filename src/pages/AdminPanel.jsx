@@ -7,7 +7,7 @@ export default function AdminPanel() {
     <div className='adminPage'>
         
         <SideBar/>
-        {/* <Section/> */}
+        
     </div>
   )
 }
