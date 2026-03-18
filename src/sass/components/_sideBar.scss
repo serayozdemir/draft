@@ -11,13 +11,12 @@
   flex-direction: column;
   z-index: 1000;
 
-  // KAPALI DURUMU
   &.closed {
     width: 80px;
     overflow: visible !important; 
     
     .sidebar-text {
-      display: none; // Yazıları tamamen yok et
+      display: none; 
     }
 
     .sidebar-logo {
@@ -35,11 +34,6 @@
       justify-content: center;
       padding: 15px 0;
 
-      .sidebar-icon {
-        margin-right: 0; // İkonun sağındaki boşluğu kaldır
-      }
-
-      // SADECE KAPALIYKEN HOVER'DA TOOLTIP GÖSTER
       &:hover::after {
         opacity: 1;
         visibility: visible;
@@ -69,7 +63,7 @@
       align-items: center;
       justify-content: center;
       border-radius: 5px;
-      color: white;
+      color: var(--text-color);
     }
   }
 
@@ -78,6 +72,24 @@
     flex-direction: column;
     padding: 10px;
     gap: 8px;
+
+    .arrow{
+      margin-left: 50px;
+    }
+    .submenu-link{
+      display: flex;
+      flex-direction: column;
+      margin-left: 20px;
+      text-decoration: none;
+      color: inherit;
+      margin-bottom: 7px;
+      border-radius: 5px;
+
+      &:hover {
+        background: rgba(0, 0, 0, 0.05);
+      }
+      
+    }
 
     .sidebar-link {
       position: relative; 
@@ -89,13 +101,13 @@
       border-radius: 8px;
       transition: all 0.2s;
 
+
       &:hover {
         background: rgba(0, 0, 0, 0.05);
       }
 
-      .sidebar-icon {
-        margin-right: 15px;
-        font-size: 1.2rem;
+      .sidebar-text{
+        margin-left: 7px;
       }
 
       

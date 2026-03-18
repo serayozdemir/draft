@@ -1,2 +1,21 @@
 @import "../base/base";
 
+.adminPage{
+    display: flex; 
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+
+    .mainContent {
+        display: flex; // Sidebar ve Content'i yatayda yan yana dizer
+        flex: 1; // Kalan tüm dikey boşluğu doldurur
+        overflow: hidden;
+
+        .pageBody {
+            flex: 1; // Sidebar'dan kalan yatay boşluğu doldurur
+            padding: 20px;
+            background-color: #f5f5f5; // Hafif gri arka plan
+            overflow-y: auto; // İçerik çoksa sadece burası scroll olsun
+        }
+    }
+}
