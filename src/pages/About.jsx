@@ -1,10 +1,39 @@
 import React from 'react'
-import Navbar from '../components/Navbar'
 
 export default function About() {
   return (
     <div className='aboutContainer'>
-        <Navbar/>
+      <div className='card-groups'>
+
+        <div className='group'>
+          <div className='mid-card'>
+
+            
+
+          </div>
+
+          <div className='mini-card'>
+
+          </div>
+          
+          <div className='mini-card'>
+
+          </div>
+
+        </div>
+
+        <div className='group'>
+          <div className='big-card'>
+
+          </div>
+          
+          <div className='mini-card'>
+
+          </div>
+        </div>
+
+      </div>
+
     </div>
   )
 }

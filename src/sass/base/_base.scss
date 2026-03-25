@@ -3,10 +3,18 @@
     --bg-primary: #e6e6e9;
     --bg-secondary: #adb5bd;
     --bg-circle: #a4c3b2;
-    --bg-sideBar: #81b29a; 
+    --bg-searchBar: #e9ecef;
+    --bg-sideBar: #c2d5c6; // #9fc490 , #96be8c
 
     --color-green: #475b63;
     --products-btn: #bfd8bd;
+
+    --sidebar-primary: #84a98c;
+    --sidebar-secondary: #52796f;
+
+    --searchbar-border:#f5f5f5;
+
+    --hover:rgba(0, 0, 0, 0.05);
 
     --price-red:#d90429;
 
@@ -45,6 +53,8 @@ html {
     overflow-x: hidden;
     min-height: 100vh;
     transition: 0.5 ease-in-out;
+
+
     @media screen and (min-width: 280px) and (max-width:1080px) {
         padding: 0;
     }

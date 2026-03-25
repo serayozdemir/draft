@@ -19,13 +19,8 @@
       display: none; 
     }
 
-    .sidebar-logo {
-      display: flex;
-      justify-content: center;
-    }
-
     .sidebar-toggle{
-      margin-left: 7px;
+      align-self: right; //değişecek, güncellenecek
       padding: 5px;
 
     }
@@ -50,14 +45,14 @@
 
     .sidebar-logo {
       font-family: var(--font-family);
-      color: var(--color-green);
+      color: var(--sidebar-primary);
     }
 
     .sidebar-toggle {
       width: 30px;
       height: 30px;
       background-color: var(--bg-sideBar);
-      border: 1px solid var(--color-green);
+      border: 2px solid var(--sidebar-primary);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -86,7 +81,7 @@
       border-radius: 5px;
 
       &:hover {
-        background: rgba(0, 0, 0, 0.05);
+        background: var(--hover);
       }
       
     }
@@ -103,7 +98,7 @@
 
 
       &:hover {
-        background: rgba(0, 0, 0, 0.05);
+        background: var(--hover);
       }
 
       .sidebar-text{
@@ -118,7 +113,6 @@
         top: 50%;
         transform: translateY(-50%) translateX(10px);
         background-color: var(--text-color); 
-        color: white;
         padding: 6px 12px;
         border-radius: 4px;
         font-size: 0.8rem;

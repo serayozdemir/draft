@@ -46,7 +46,7 @@ export default function AdminHeader() {
 
             <div className="header-right">
                 
-                <span>Profil</span>
+                <span>Profil*</span>
             </div>
         </header>
     </div>

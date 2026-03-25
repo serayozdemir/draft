@@ -16,7 +16,7 @@ export default function Sidebar() {
   return (
     <aside className={`sidebar ${isOpen ? 'open' : 'closed'}`}>
       <div className="sidebar-header">
-        <h2 className="sidebar-logo">{isOpen ? 'Candy' : ' C '}</h2>
+        
         <button className="sidebar-toggle" onClick={() => setIsOpen(!isOpen)}>
           {isOpen ? <IoIosArrowBack /> : <IoIosArrowForward />}
         </button>
@@ -24,7 +24,7 @@ export default function Sidebar() {
 
       <nav className="sidebar-nav">
         
-        <Link to="/" className={`sidebar-link ${location.pathname === '/' ? 'active' : ''}`}>
+        <Link to="/" className={`sidebar-link ${location.pathname === '/dashboard-admin' ? 'active' : ''}`}>
           <RiHome2Line />
           <span className="sidebar-text">Dashboard</span>
         </Link>
@@ -56,14 +56,14 @@ export default function Sidebar() {
           {/* Alt menü: Hem Sidebar açık olmalı hem de dropdown tıklanmış olmalı */}
           {isOpen && isProductsOpen && (
             <div className="sidebar-submenu">
-              <Link to="/products" className="submenu-link">List Products</Link>
-              <Link to="/add-product" className="submenu-link">Add Product</Link>
+              <Link to="/products-admin" className="submenu-link">List Products</Link>
+              <Link to="/add-product-admin" className="submenu-link">Add Product</Link>
             </div>
           )}
         </div>
 
         
-        <Link to="/about" className={`sidebar-link ${location.pathname === '/about' ? 'active' : ''}`}>
+        <Link to="/about" className={`sidebar-link ${location.pathname === '/about-admin' ? 'active' : ''}`}>
           <PiUserListLight />
           <span className="sidebar-text">About Us</span>
         </Link>

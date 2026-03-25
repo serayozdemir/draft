@@ -1,12 +1,10 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
-import Navbar from '../components/Navbar';
 import candy from "../images/candy.png";
 
 export default function Home() {
   return (
     <div className="home-page">
-      <Navbar/>
 
       {/* Ana Metin Bloğu */}
       <div className="content-box">
