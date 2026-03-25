@@ -2,10 +2,14 @@
 
 .products-page{
 
-    margin-top: 150px;
+    margin-top: 100px;
     margin-left: 70px;
     margin-right: 70px;
     margin-bottom: 70px;
      
-    background: var(--background);
+    background: var(--bg-primary);
+
+    .footer{
+        margin-top: 20px;
+    }
 }

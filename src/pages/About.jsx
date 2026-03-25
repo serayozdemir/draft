@@ -1,4 +1,5 @@
 import React from 'react'
+import Footer from "../components/Footer"
 
 export default function About() {
   return (
@@ -26,13 +27,17 @@ export default function About() {
           <div className='big-card'>
 
           </div>
-          
+
           <div className='mini-card'>
 
           </div>
         </div>
 
       </div>
+      <div className='footer'>
+        <Footer/>
+      </div>
+      
 
     </div>
   )

@@ -8,8 +8,6 @@ import AdminPanel from './pages/AdminPanel';
 
 import "./sass/index.scss";
 import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-
 
 export default function App() {
   return (
